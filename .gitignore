@@ -1,0 +1,21 @@
+# Entorno virtual de Python
+.venv/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Archivos específicos que no queremos
+PROYECTO.zip
+
+# Large model files
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+
+# Checkpoint directories
+*checkpoint*
+notebooks/data/processed/distilbert_checkpoints/
