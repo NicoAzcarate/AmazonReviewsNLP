@@ -1,0 +1,2 @@
+model,split,accuracy,f1_macro,precision_macro,recall_macro
+DistilBERT,test,0.8988888888888888,0.8989537236828715,0.8990834070891056,0.8988888888888887

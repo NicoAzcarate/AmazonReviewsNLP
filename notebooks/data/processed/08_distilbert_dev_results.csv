@@ -1,0 +1,2 @@
+model,split,accuracy,f1_macro,precision_macro,recall_macro
+DistilBERT,dev,0.8968888888888888,0.8968626940462593,0.8969671950999047,0.8968888888888888

@@ -1,0 +1,7 @@
+true,pred,count
+Electronics,Home & Kitchen,62
+Grocery,Home & Kitchen,50
+Home & Kitchen,Electronics,43
+Home & Kitchen,Grocery,27
+Grocery,Electronics,15
+Electronics,Grocery,3
